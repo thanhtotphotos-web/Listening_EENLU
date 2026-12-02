@@ -120,25 +120,25 @@ details{margin-top:8px;font-size:14px} summary{cursor:pointer;color:var(--accent
 
 <script>
 var T1={
- 1:{t:'Part 1',sub:'Mô tả tranh',r:[1,10],ch:4,a:'audio/part1.mp3',d:371.4,dir:'Nghe 4 câu mô tả cho mỗi bức tranh rồi chọn câu mô tả đúng nhất. Các câu mô tả chỉ đọc một lần và không in trong đề.'},
- 2:{t:'Part 2',sub:'Hỏi đáp',r:[11,40],ch:3,a:'audio/part2.mp3',d:814.5,dir:'Nghe một câu hỏi hoặc câu nói và ba câu đáp lại, chọn câu đáp phù hợp nhất (A, B hoặc C).'},
- 3:{t:'Part 3',sub:'Hội thoại ngắn',r:[41,70],ch:4,a:'audio/part3.mp3',d:721.6,dir:'Nghe các đoạn hội thoại giữa hai người, mỗi đoạn trả lời ba câu hỏi.'},
- 4:{t:'Part 4',sub:'Bài nói ngắn',r:[71,100],ch:4,a:'audio/part4.mp3',d:808.8,dir:'Nghe các bài nói của một người, mỗi bài trả lời ba câu hỏi.'}
+ 1:{t:'Part 1',sub:'Mô tả tranh',r:[1,10],ch:4,a:'audio_part1.mp3',d:371.4,dir:'Nghe 4 câu mô tả cho mỗi bức tranh rồi chọn câu mô tả đúng nhất. Các câu mô tả chỉ đọc một lần và không in trong đề.'},
+ 2:{t:'Part 2',sub:'Hỏi đáp',r:[11,40],ch:3,a:'audio_part2.mp3',d:814.5,dir:'Nghe một câu hỏi hoặc câu nói và ba câu đáp lại, chọn câu đáp phù hợp nhất (A, B hoặc C).'},
+ 3:{t:'Part 3',sub:'Hội thoại ngắn',r:[41,70],ch:4,a:'audio_part3.mp3',d:721.6,dir:'Nghe các đoạn hội thoại giữa hai người, mỗi đoạn trả lời ba câu hỏi.'},
+ 4:{t:'Part 4',sub:'Bài nói ngắn',r:[71,100],ch:4,a:'audio_part4.mp3',d:808.8,dir:'Nghe các bài nói của một người, mỗi bài trả lời ba câu hỏi.'}
 };
 var T2=JSON.parse(JSON.stringify(T1));
-[1,2,3,4].forEach(function(p){T2[p].a='audio2/part'+p+'.mp3'});
+[1,2,3,4].forEach(function(p){T2[p].a='audio2_part'+p+'.mp3'});
 T2[1].d=383.5;T2[2].d=840.0;T2[3].d=764.5;T2[4].d=788.6;
 var T3=JSON.parse(JSON.stringify(T1));
-[1,2,3,4].forEach(function(p){T3[p].a='audio3/part'+p+'.mp3'});
+[1,2,3,4].forEach(function(p){T3[p].a='audio3_part'+p+'.mp3'});
 T3[1].d=300.5;T3[2].d=654.5;T3[3].d=332.5;T3[4].d=455.4;
 var T4=JSON.parse(JSON.stringify(T1));
-[1,2,3,4].forEach(function(p){T4[p].a='audio4/part'+p+'.mp3'});
+[1,2,3,4].forEach(function(p){T4[p].a='audio4_part'+p+'.mp3'});
 T4[1].d=308.5;T4[2].d=675.0;T4[3].d=352.0;T4[4].d=453.9;
 var T5=JSON.parse(JSON.stringify(T1));
-[1,2,3,4].forEach(function(p){T5[p].a='audio5/part'+p+'.mp3'});
+[1,2,3,4].forEach(function(p){T5[p].a='audio5_part'+p+'.mp3'});
 T5[1].d=329.5;T5[2].d=677.0;T5[3].d=726.5;T5[4].d=829.0;
 var T6=JSON.parse(JSON.stringify(T1));
-[1,2,3,4].forEach(function(p){T6[p].a='audio6/part'+p+'.mp3'});
+[1,2,3,4].forEach(function(p){T6[p].a='audio6_part'+p+'.mp3'});
 T6[1].d=320.5;T6[2].d=670.3;T6[3].d=702.1;T6[4].d=869.1;
 var TESTS={1:{name:'Practice Test 1',data:'data.json',parts:T1},2:{name:'Practice Test 2',data:'data2.json',parts:T2},3:{name:'Practice Test 3',data:'data3.json',parts:T3},4:{name:'Practice Test 4',data:'data4.json',parts:T4},5:{name:'Practice Test 5',data:'data5.json',parts:T5},6:{name:'Practice Test 6',data:'data6.json',parts:T6}};
 var PARTS=T1, Q=[], CACHE={}, S={test:1,view:'home',part:1,exam:false,scope:[1,2,3,4],ans:{},played:{},filter:'all'};
